@@ -1,0 +1,29 @@
+{
+  "name": "@kanadi/user-agent",
+  "version": "1.0.0",
+  "module": "index.ts",
+  "main": "index.ts",
+  "type": "module",
+  "author": {
+    "name": "Yuchan Han",
+    "email": "yuchanhan71@gmail.com",
+    "url": "https://github.com/h053698"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "types": "./types.ts"
+    }
+  },
+  "files": [
+    "index.ts",
+    "types.ts",
+    "bot-user-agents.json"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
